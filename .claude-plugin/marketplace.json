@@ -1,0 +1,26 @@
+{
+  "name": "elnebuloso",
+  "description": "Plugin-Marketplace für Agent-Plugins – Claude Code und mehr.",
+  "owner": {
+    "name": "elnebuloso",
+    "url": "https://github.com/elnebuloso"
+  },
+  "plugins": [
+    {
+      "name": "schicht",
+      "description": "Agent-Plugin für tägliche Workflows: Rituale und Werkzeuge rund um die Arbeit mit Agents.",
+      "source": {
+        "source": "github",
+        "repo": "elnebuloso/agent-plugin-schicht"
+      }
+    },
+    {
+      "name": "schreibstube",
+      "description": "Agent-Plugin zum Schreiben von Büchern: von der ersten Idee bis zum fertigen Manuskript.",
+      "source": {
+        "source": "github",
+        "repo": "elnebuloso/agent-plugin-schreibstube"
+      }
+    }
+  ]
+}
