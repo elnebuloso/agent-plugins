@@ -21,6 +21,14 @@
         "source": "github",
         "repo": "elnebuloso/agent-plugin-schreibstube"
       }
+    },
+    {
+      "name": "coding",
+      "description": "Rules and skills for coding agents — pick the rules your project needs, installed as files you own.",
+      "source": {
+        "source": "github",
+        "repo": "elnebuloso/agent-plugin-coding"
+      }
     }
   ]
 }
