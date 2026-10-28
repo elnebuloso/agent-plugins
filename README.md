@@ -18,7 +18,7 @@ Danach Plugins installieren – immer mit `@elnebuloso`:
 ```bash
 claude plugin install schicht@elnebuloso
 claude plugin install schreibstube@elnebuloso
-claude plugin install coding@elnebuloso
+claude plugin install charter@elnebuloso
 ```
 
 ## Plugins
@@ -27,7 +27,7 @@ claude plugin install coding@elnebuloso
 |---|---|
 | [schicht](https://github.com/elnebuloso/agent-plugin-schicht) | Agent-Plugin für tägliche Workflows: Rituale und Werkzeuge rund um die Arbeit mit Agents. |
 | [schreibstube](https://github.com/elnebuloso/agent-plugin-schreibstube) | Agent-Plugin zum Schreiben von Büchern: von der ersten Idee bis zum fertigen Manuskript. |
-| [coding](https://github.com/elnebuloso/agent-plugin-coding) | Rules and skills for coding agents — pick the rules your project needs, installed as files you own. |
+| [charter](https://github.com/elnebuloso/agent-plugin-charter) | Rules and skills for coding agents — pick the rules your project needs, installed as files you own. |
 
 ## Aktualisieren
 
@@ -35,7 +35,7 @@ claude plugin install coding@elnebuloso
 claude plugin marketplace update elnebuloso
 claude plugin update schicht@elnebuloso
 claude plugin update schreibstube@elnebuloso
-claude plugin update coding@elnebuloso
+claude plugin update charter@elnebuloso
 ```
 
 ## Neues Plugin aufnehmen
