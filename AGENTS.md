@@ -6,7 +6,7 @@ live in their own repos (`elnebuloso/agent-plugin-<name>`).
 ## Language
 
 - `README.md` is written in German.
-- `CLAUDE.md` and commit messages are written in English.
+- `AGENTS.md` and commit messages are written in English.
 
 ## Marketplace entries
 
