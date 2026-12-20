@@ -25,7 +25,8 @@ live in their own repos (`elnebuloso/agent-plugin-<name>`).
 
 ## Git
 
-- Conventional Commits, English. Example: `feat: add <name> plugin`
+- Conventional Commits, English, always with a scope: the plugin's name, otherwise the area.
+  Example: `feat(<name>): add plugin`
 - Stage and commit changes independently after each completed, coherent work step.
 - Run `claude plugin validate .` before pushing.
 - Ask before pushing.
