@@ -28,7 +28,7 @@ claude plugin install werkbank@elnebuloso
 |---|---|
 | [schicht](https://github.com/elnebuloso/agent-plugin-schicht) | Agent-Plugin für tägliche Workflows: Rituale und Werkzeuge rund um die Arbeit mit Agents. |
 | [schreibstube](https://github.com/elnebuloso/agent-plugin-schreibstube) | Agent-Plugin zum Schreiben von Büchern: von der ersten Idee bis zum fertigen Manuskript. |
-| [charter](https://github.com/elnebuloso/agent-plugin-charter) | Rules and skills for coding agents — pick the rules your project needs, installed as files you own. |
+| [charter](https://github.com/elnebuloso/agent-plugin-charter) | Rules for coding agents — pick the ones your project needs, installed as files you own. |
 | [werkbank](https://github.com/elnebuloso/agent-plugin-werkbank) | Agent-Plugin für die Softwareentwicklung: Skills und Werkzeuge für die tägliche Arbeit am Code. |
 
 ## Aktualisieren

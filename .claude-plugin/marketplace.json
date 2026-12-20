@@ -24,7 +24,7 @@
     },
     {
       "name": "charter",
-      "description": "Rules and skills for coding agents — pick the rules your project needs, installed as files you own.",
+      "description": "Rules for coding agents — pick the ones your project needs, installed as files you own.",
       "source": {
         "source": "github",
         "repo": "elnebuloso/agent-plugin-charter"
